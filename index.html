@@ -40,6 +40,9 @@ strong{color:var(--accent)}
 
 .hero{display:flex;flex-direction:column;gap:14px}
 .hero .lead{font-size:1.15rem}
+.back{align-self:flex-start;padding:6px 0;font-size:.9rem;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--accent)}
+@media print{.back{display:none}}
 .drug{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
 .drug b{color:var(--ink);font-weight:500}
 
@@ -175,6 +178,7 @@ footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padd
 <div class="wrap">
 
   <header class="hero">
+    <a class="back" href="https://chunyenlin.com/">← 回作品集</a>
     <span class="draft">病人衛教資訊・有疑問請詢問您的醫療團隊</span>
     <h1>一個月一針，<br>穩穩地照顧自己</h1>
     <p class="lead">醫師建議您考慮「長效針劑」嗎？這一頁用簡單的話說明它是什麼、為什麼一次的劑量看起來比較多，以及它能讓生活輕鬆多少。</p>
@@ -590,7 +594,6 @@ footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padd
   </section>
 
   <footer>
-    <a href="https://chunyenlin.com/" style="color:var(--accent);padding:8px 0">← 回林俊言的作品集</a>
     <span>本頁為衛教說明，不能取代醫師的診療與建議。有任何疑問，請詢問您的醫療團隊。</span>
     <span>內容依據 paliperidone palmitate 長效注射劑的一般資訊整理，使用前請以台灣核准仿單與院內作業規範審閱。</span>
   </footer>
